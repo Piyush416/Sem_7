@@ -1,0 +1,10 @@
+Syllabus of mid:
+--------------------
+
+INS: chapter 1-3
+
+HPC: chapter 1-3 (in chapter 3 , till  the building blocks: send and receive operations)
+
+Cybersecurity: chapter 1-3 (in chapter 3, till VPN)
+
+STQA: chapter 1-3

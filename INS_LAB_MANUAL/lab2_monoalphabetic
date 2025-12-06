@@ -1,0 +1,63 @@
+def create_mapping():
+    mapping = {
+        'a': 'i', 'b': 'j', 'c': 'k', 'd': 'l', 'e': 'm',
+        'f': 'n', 'g': 'o', 'h': 'p', 'i': 'q', 'j': 'r',
+        'k': 's', 'l': 't', 'm': 'u', 'n': 'v', 'o': 'w',
+        'p': 'x', 'q': 'y', 'r': 'z', 's': 'a', 't': 'b',
+        'u': 'c', 'v': 'd', 'w': 'e', 'x': 'f', 'y': 'g', 'z': 'h',
+        'A': 'I', 'B': 'J', 'C': 'K', 'D': 'L', 'E': 'M',
+        'F': 'N', 'G': 'O', 'H': 'P', 'I': 'Q', 'J': 'R',
+        'K': 'S', 'L': 'T', 'M': 'U', 'N': 'V', 'O': 'W',
+        'P': 'X', 'Q': 'Y', 'R': 'Z', 'S': 'A', 'T': 'B',
+        'U': 'C', 'V': 'D', 'W': 'E', 'X': 'F', 'Y': 'G', 'Z': 'H'
+    }
+    return mapping
+# reverse mapping for decryption
+def create_reverse_mapping(mapping):
+    reverse_mapping = {}
+    for key, value in mapping.items():
+        reverse_mapping[value] = key
+    return reverse_mapping
+
+def encrypt_with_mapping(text, mapping):
+    result = ""
+    for char in text:
+        if char in mapping:
+            result += mapping[char]
+        else:
+            result += char
+    return result
+
+def decrypt_with_mapping(text, reverse_mapping):
+    result = ""
+    for char in text:
+        if char in reverse_mapping:
+            result += reverse_mapping[char]
+        else:
+            result += char 
+    return result
+
+mapping = create_mapping()
+reverse_mapping = create_reverse_mapping(mapping)
+
+text = input("Enter the text: ")
+print("Want to encrypt or decrypt? (e/d): ")
+choice = input().lower()
+
+if choice == 'e':
+    encrypted_text = encrypt_with_mapping(text, mapping)
+    print("Encrypted text:", encrypted_text)
+elif choice == 'd':
+    decrypted_text = decrypt_with_mapping(text, reverse_mapping)
+    print("Decrypted text:", decrypted_text)
+else:
+    print("Invalid choice. Please enter 'e' for encryption or 'd' for decryption.")
+
+print("\nCharacter mapping used:")
+print("Original -> Encrypted")
+for i in range(26):
+    original = chr(ord('a') + i)
+    encrypted = mapping[original]
+    print(f"{original} -> {encrypted}", end="  ")
+    if (i + 1) % 5 == 0:
+        print()

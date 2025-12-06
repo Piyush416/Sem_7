@@ -1,0 +1,264 @@
+{
+  "id": "4857aed9-1474-4f57-a42a-b0dbf4ad2107",
+  "version": "2.0",
+  "name": "Pufaculty_testing",
+  "url": "https://pufaculty.vercel.app",
+  "tests": [{
+    "id": "3653a7e7-2cca-466a-a97e-4ce967d56c07",
+    "name": "ValidLogin",
+    "commands": [{
+      "id": "60b474fd-5db2-4b60-9578-fd66a4cac375",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6bdb242b-ab8a-41aa-bdda-ac6e7da06839",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "638x679",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1470c664-0dbf-4469-b14a-c1cea2e08c7e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hamburger",
+      "targets": [
+        ["css=.hamburger", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/nav/div", "xpath:idRelative"],
+        ["xpath=//nav/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "34552f10-95e7-4e60-95c5-c09060dfe760",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Login",
+      "targets": [
+        ["linkText=Login", "linkText"],
+        ["css=li:nth-child(2) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Login')]", "xpath:link"],
+        ["xpath=//div[@id='root']/div/div/nav/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/login')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Login')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "268e8691-1a3e-405a-b69d-93e5f9a6eda6",
+      "comment": "",
+      "command": "click",
+      "target": "css=input:nth-child(3)",
+      "targets": [
+        ["css=input:nth-child(3)", "css:finder"],
+        ["xpath=//input[@type='Number']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/form/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3c96cc48-3915-4bce-8089-e47044bc2532",
+      "comment": "",
+      "command": "type",
+      "target": "css=input:nth-child(3)",
+      "targets": [
+        ["css=input:nth-child(3)", "css:finder"],
+        ["xpath=//input[@type='Number']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/form/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "2203031050081"
+    }, {
+      "id": "ba5c9865-9084-4dcd-a473-eb0a3a1e8390",
+      "comment": "",
+      "command": "type",
+      "target": "css=input:nth-child(4)",
+      "targets": [
+        ["css=input:nth-child(4)", "css:finder"],
+        ["xpath=//input[@type='password']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/form/input[2]", "xpath:idRelative"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": "123"
+    }, {
+      "id": "227bf06f-7734-4280-bda8-99c39dc8c75c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.loginSubmit",
+      "targets": [
+        ["css=.loginSubmit", "css:finder"],
+        ["xpath=//input[@type='submit']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/form/input[3]", "xpath:idRelative"],
+        ["xpath=//input[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "941c0ced-4a21-4aa8-ad75-898f945c04f9",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#\\30 > .submit-feedback",
+      "targets": [
+        ["css=#\\30 > .submit-feedback", "css:finder"],
+        ["xpath=//div[@id='0']/button", "xpath:idRelative"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Submit Feedback')]", "xpath:innerText"]
+      ],
+      "value": "Submit Feedback"
+    }, {
+      "id": "04c8e9f5-554b-44fa-aee6-bb4213a1e293",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "5422d160-ff57-4e66-9fd8-82a029056d01",
+    "name": "InvalidLogin",
+    "commands": [{
+      "id": "de6bdb7e-8c82-48f9-9ad4-81dddcc77d75",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "58102c96-15f5-4f66-aab3-47e8cd14a63a",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "638x678",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1cd49b30-0cfd-4294-ba4e-424a3c4cf168",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hamburger > div:nth-child(2)",
+      "targets": [
+        ["css=.hamburger > div:nth-child(2)", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/nav/div/div[2]", "xpath:idRelative"],
+        ["xpath=//div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "69f6e69b-6238-48d9-a3c1-3690b33499e4",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Login",
+      "targets": [
+        ["linkText=Login", "linkText"],
+        ["css=li:nth-child(2) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Login')]", "xpath:link"],
+        ["xpath=//div[@id='root']/div/div/nav/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/login')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Login')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "20c1eadd-7ae4-4d82-b753-f9cad5996ca9",
+      "comment": "",
+      "command": "click",
+      "target": "css=input:nth-child(3)",
+      "targets": [
+        ["css=input:nth-child(3)", "css:finder"],
+        ["xpath=//input[@type='Number']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/form/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ab3846e3-fb2f-4abb-8f27-655b7777da81",
+      "comment": "",
+      "command": "type",
+      "target": "css=input:nth-child(3)",
+      "targets": [
+        ["css=input:nth-child(3)", "css:finder"],
+        ["xpath=//input[@type='Number']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/form/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "2203031050345"
+    }, {
+      "id": "f71440fc-577b-4b39-a62d-875a6ebe850e",
+      "comment": "",
+      "command": "type",
+      "target": "css=input:nth-child(4)",
+      "targets": [
+        ["css=input:nth-child(4)", "css:finder"],
+        ["xpath=//input[@type='password']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/form/input[2]", "xpath:idRelative"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": "asdlkb"
+    }, {
+      "id": "9e8ee94e-1267-4ad0-b50a-baad28a90db9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.loginSubmit",
+      "targets": [
+        ["css=.loginSubmit", "css:finder"],
+        ["xpath=//input[@type='submit']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/form/input[3]", "xpath:idRelative"],
+        ["xpath=//input[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "70f56e33-697e-47d3-a837-d8b674a83486",
+      "comment": "",
+      "command": "assertAlert",
+      "target": "User Not Found",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2aba9ea0-8122-4c9d-b4e8-49809baa4a37",
+      "comment": "",
+      "command": "click",
+      "target": "css=div:nth-child(3)",
+      "targets": [
+        ["css=div:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/nav/div/div[3]", "xpath:idRelative"],
+        ["xpath=//div[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "52ab2494-8a26-4db6-b5fc-333eccec2145",
+      "comment": "",
+      "command": "click",
+      "target": "css=.loginSubmit",
+      "targets": [
+        ["css=.loginSubmit", "css:finder"],
+        ["xpath=//input[@type='submit']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/form/input[3]", "xpath:idRelative"],
+        ["xpath=//input[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8a890b80-6b51-46cb-a826-cc8a365ace6f",
+      "comment": "",
+      "command": "assertAlert",
+      "target": "User Not Found",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "13e61a7d-151e-4345-82a5-7a6f77e06e72",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "b04312a8-2c6a-4f4f-b9e3-44494fec0a0c",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://pufaculty.vercel.app/"],
+  "plugins": []
+}

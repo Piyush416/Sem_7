@@ -1,0 +1,292 @@
+--------------
+Set 1
+
+--------------
+1. What is an Information System?
+
+a) A set of interconnected components that collect, process, store, and distribute information.
+b) A single device that processes information.
+c) A software that manages data.
+d) A network of computers.
+
+Answer: a) A set of interconnected components that collect, process, store, and distribute information.
+
+2. What are the components of an Information System?
+
+a) Hardware, Software, Data, Procedures, People
+b) Hardware, Software, Data
+c) People, Procedures, Data
+d) Hardware, Software
+
+Answer: a) Hardware, Software, Data, Procedures, People
+
+3. What is the role of People in an Information System?
+
+a) To develop and maintain the system
+b) To use the system
+c) To provide data
+d) All of the above
+
+Answer: d) All of the above
+
+4. What is Data in the context of Information Systems?
+
+a) Raw facts and figures
+b) Processed information
+c) A set of instructions
+d) A type of software
+
+Answer: a) Raw facts and figures
+
+5. What is the purpose of Procedures in an Information System?
+
+a) To standardize and streamline processes
+b) To collect data
+c) To process information
+d) To store data
+
+Answer: a) To standardize and streamline processes
+
+6. What is a Transaction Processing System?
+
+a) A system that analyzes data for decision-making
+b) A system that processes routine transactions
+c) A system that provides summaries of data
+d) A system that supports strategic planning
+
+Answer: b) A system that processes routine transactions
+
+7. What is a Decision Support System?
+
+a) A system that processes routine transactions
+b) A system that analyzes data for decision-making
+c) A system that provides summaries of data
+d) A system that supports strategic planning
+
+Answer: b) A system that analyzes data for decision-making
+
+8. What is an Executive Information System?
+
+a) A system that supports strategic planning
+b) A system that analyzes data for decision-making
+c) A system that provides summaries of data
+d) A system that processes routine transactions
+
+Answer: a) A system that supports strategic planning
+
+9. What is Information Security?
+
+a) The protection of information from unauthorized access
+b) The protection of hardware from damage
+c) The protection of software from viruses
+d) The protection of data from loss
+
+Answer: a) The protection of information from unauthorized access
+
+10. What are the goals of Information Security?
+
+a) Confidentiality, Integrity, Availability
+b) Confidentiality, Integrity
+c) Integrity, Availability
+d) Confidentiality, Availability
+
+Answer: a) Confidentiality, Integrity, Availability
+
+11. What is Cybersecurity?
+
+a) The protection of information from unauthorized access
+b) The protection of digital systems and data from cyber-attacks
+c) The protection of hardware from damage
+d) The protection of software from viruses
+
+Answer: b) The protection of digital systems and data from cyber-attacks
+
+12. Why is Cybersecurity important?
+
+a) To protect against financial loss
+b) To protect against reputational damage
+c) To protect against intellectual property theft
+d) All of the above
+
+Answer: d) All of the above
+
+13. What is Information Assurance?
+
+a) The practice of protecting information from unauthorized access
+b) The practice of managing risks related to the use, processing, storage, and transmission of information
+c) The practice of protecting digital systems and data from cyber-attacks
+d) The practice of ensuring the availability of information
+
+Answer: b) The practice of managing risks related to the use, processing, storage, and transmission of information
+
+14. What is the purpose of Information Assurance?
+
+a) To protect against financial loss
+b) To protect against reputational damage
+c) To ensure the reliability and integrity of information
+d) To ensure the availability of information
+
+Answer: c) To ensure the reliability and integrity of information
+
+15. What is the difference between Cybersecurity and Information Security?
+
+a) Cybersecurity focuses on digital systems, while Information Security focuses on information
+b) Cybersecurity focuses on information, while Information Security focuses on digital systems
+c) Cybersecurity is a subset of Information Security
+d) Information Security is a subset of Cybersecurity
+
+Answer: a) Cybersecurity focuses on digital systems, while Information Security focuses on information
+
+--------------
+--------------
+Set 2
+
+--------------
+1. What is the role of End Users in an Information System?
+
+a) To develop and maintain the system
+b) To use the system
+c) To provide data
+d) To manage the system
+
+Answer: b) To use the system
+
+2. What is the role of IS Specialists in an Information System?
+
+a) To use the system
+b) To develop and maintain the system
+c) To provide data
+d) To manage the system
+
+Answer: b) To develop and maintain the system
+
+3. What is the purpose of Data in an Information System?
+
+a) To provide instructions
+b) To store information
+c) To process transactions
+d) To support decision-making
+
+Answer: d) To support decision-making
+
+4. What is the difference between Data and Information?
+
+a) Data is processed, while Information is raw
+b) Data is raw, while Information is processed
+c) Data is qualitative, while Information is quantitative
+d) Data is quantitative, while Information is qualitative
+
+Answer: b) Data is raw, while Information is processed
+
+5. What is the purpose of a Management Information System (MIS)?
+
+a) To process routine transactions
+b) To provide summaries of data
+c) To support strategic planning
+d) To analyze data for decision-making
+
+Answer: b) To provide summaries of data
+
+6. What is an Enterprise Resource Planning (ERP) system?
+
+a) A system that processes routine transactions
+b) A system that provides summaries of data
+c) A system that integrates various business functions
+d) A system that supports strategic planning
+
+Answer: c) A system that integrates various business functions
+
+7. What is an Expert System?
+
+a) A system that provides summaries of data
+b) A system that analyzes data for decision-making
+c) A system that mimics human expertise
+d) A system that processes routine transactions
+
+Answer: c) A system that mimics human expertise
+
+8. What is the purpose of System Survey in the development of an Information System?
+
+a) To identify problems and opportunities
+b) To design the system
+c) To implement the system
+d) To test the system
+
+Answer: a) To identify problems and opportunities
+
+9. What is the purpose of System Analysis in the development of an Information System?
+
+a) To identify problems and opportunities
+b) To design the system
+c) To gather requirements
+d) To implement the system
+
+Answer: c) To gather requirements
+
+10. What is the purpose of System Design in the development of an Information System?
+
+a) To gather requirements
+b) To design the system
+c) To implement the system
+d) To test the system
+
+Answer: b) To design the system
+
+11. What is the purpose of Testing in the development of an Information System?
+
+a) To ensure the system meets requirements
+b) To design the system
+c) To implement the system
+d) To gather requirements
+
+Answer: a) To ensure the system meets requirements
+
+12. What is the purpose of Change and Maintenance in the development of an Information System?
+
+a) To ensure the system meets requirements
+b) To design the system
+c) To implement the system
+d) To ensure the system continues to meet changing needs
+
+Answer: d) To ensure the system continues to meet changing needs
+
+13. What is Information Risk Management?
+
+a) The practice of protecting information from unauthorized access
+b) The practice of managing risks related to the use, processing, storage, and transmission of information
+c) The practice of ensuring the availability of information
+d) The practice of protecting digital systems and data from cyber-attacks
+
+Answer: b) The practice of managing risks related to the use, processing, storage, and transmission of information
+
+14. What is the purpose of Encryption in Information Security?
+
+a) To protect information from unauthorized access
+b) To ensure the availability of information
+c) To manage risks related to information
+d) To protect digital systems and data from cyber-attacks
+
+Answer: a) To protect information from unauthorized access
+
+15. What is the difference between Cybersecurity and Information Security?
+
+a) Cybersecurity focuses on digital systems, while Information Security focuses on information
+b) Cybersecurity focuses on information, while Information Security focuses on digital systems
+c) Cybersecurity is a subset of Information Security
+d) Information Security is a subset of Cybersecurity
+
+Answer: a) Cybersecurity focuses on digital systems, while Information Security focuses on information
+
+
+
+
+
+
+
+
+
+
+
+
+
+
